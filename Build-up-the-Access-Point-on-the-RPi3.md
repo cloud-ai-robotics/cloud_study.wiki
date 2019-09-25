@@ -343,6 +343,7 @@ wlan1 은 AP master interface
 [1] [https://frillip.com/using-your-raspberry-pi-3-as-a-wifi-access-point-with-hostapd/](https://frillip.com/using-your-raspberry-pi-3-as-a-wifi-access-point-with-hostapd/)
 
 [2] [https://serverfault.com/questions/152363/bridging-wlan0-to-eth0](https://serverfault.com/questions/152363/bridging-wlan0-to-eth0)
+
 [3] [Setting up a Raspberry Pi as an access point in a standalone network (NAT)](https://www.raspberrypi.org/documentation/configuration/wireless/access-point.md)
 
 # 2019. 7. 16
