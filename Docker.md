@@ -3,7 +3,7 @@
 ```
 # syntax=docker/dockerfile:experimental
 FROM ubuntu:18.04
-MAINTAINER Sungjae Park <nicesj@nicesj.com>
+MAINTAINER anon <cloud@futuremobile.net>
 RUN apt-get update
 RUN apt-get install -y git
 RUN echo "StrictHostKeyChecking no" >> /etc/ssh/ssh_config
